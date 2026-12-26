@@ -17,5 +17,6 @@
   { "repo": "rzrMC/SupplyCart", "author": "users", "mods": ["SupplyCart"] },
   { "repo": "vynox145/DCT-MoreWalls", "author": "vynox145", "mods": ["MoreWalls"] },
   { "repo": "uta1508/DCT-Technician-Shift", "author": "uta1508", "mods": ["DCTTechnicianShift"] },
-  { "repo": "p0st21/DCT-War", "author": "p0st21", "mods": ["DCTWar"] }
+  { "repo": "p0st21/DCT-War", "author": "p0st21", "mods": ["DCTWar"] },
+  { "repo": "Yelleyy/DCT-Thai", "author": "Yelleyy", "mods": ["DataCenterThai"] }
 ]
