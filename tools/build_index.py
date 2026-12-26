@@ -61,7 +61,8 @@ def main():
         if not REPO.fullmatch(repo) or repo in repos:
             continue
         try:
-            repos[repo] = trim(load(repo))
+            # MajinBarx's mods are no longer offered. The empty list must stay: a missing project is asked for directly.
+            repos[repo] = [] if repo == "ModworksDCT/DCT-Mods" else trim(load(repo))
         except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
             if repo in OWN:
                 sys.exit(f"{repo} can't be loaded, so there is no new index: {e}")

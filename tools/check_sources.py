@@ -210,7 +210,7 @@ def main(path):
     except (ValueError, AssertionError) as e:
         errors.append(f"sources.json is not a valid JSON list. {e}")
         return
-    own = {p.parent.name.lower() for p in ROOT.glob("*/mod.json")} | {"dctmodkit", "ue4ss"}
+    own = {p.parent.name.lower() for p in ROOT.glob("*/mod.json")} | {"dctmodkit", "ue4ss", "areaextension"}
     repos, ids = set(), {}
     for n, s in enumerate(sources, 1):
         repo = s.get("repo") if isinstance(s, dict) else None
